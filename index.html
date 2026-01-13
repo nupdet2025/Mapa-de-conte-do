@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa de Conteúdo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Mapa de Conteúdo</h1>
+            <p class="subtitle">Planejamento estratégico de marketing</p>
+        </header>
+
+        <form id="contentMapForm">
+            <div class="field section-title">
+                <label for="title">Título do Projeto</label>
+                <input type="text" id="title" placeholder="Ex: Lançamento de Marca de Moda">
+		<div id="print-title" class="print-field"></div>
+            </div>
+
+            <div class="field section-persona">
+                <label for="persona">👤 Persona</label>
+                <textarea id="persona" class="auto-grow" placeholder="Descreva sua persona principal"></textarea>
+                <div id="print-persona" class="print-field"></div>
+            </div>
+
+            <div class="field section-top">
+                <label for="top">🌱 Topo de Funil (Atração)</label>
+                <textarea id="top" class="auto-grow" placeholder="Conteúdos educativos"></textarea>
+                <div id="print-top" class="print-field"></div>
+            </div>
+
+            <div class="field section-middle">
+                <label for="middle">🌀 Meio de Funil (Consideração)</label>
+                <textarea id="middle" class="auto-grow" placeholder="Conteúdos de engajamento"></textarea>
+                <div id="print-middle" class="print-field"></div>
+            </div>
+
+            <div class="field section-bottom">
+                <label for="bottom">💰 Fundo de Funil (Conversão)</label>
+                <textarea id="bottom" class="auto-grow" placeholder="Conteúdos de venda"></textarea>
+                <div id="print-bottom" class="print-field"></div>
+            </div>
+
+            <div class="field section-seo">
+                <label for="seo">🔍 Palavras-chave (SEO)</label>
+                <input type="text" id="seo" placeholder="Separe por vírgulas">
+		<div id="print-seo" class="print-field"></div>
+            </div>
+
+           <div class="buttons">
+    <button type="button" class="btn-print" onclick="prepararImpressao()">
+        🚀 Gerar PDF / Imprimir
+    </button>
+
+    <button type="button" class="btn-clear" onclick="limparFormulario()">
+        🧹 Limpar
+    </button>
+</div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
